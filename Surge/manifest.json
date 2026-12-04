@@ -187,17 +187,17 @@
       "sha256": "a8b516163e1c07149d8bc7162f2edf65596c1a189feea09bed312dc8ad05c56b"
     },
     "Reject": {
-      "rules": 197086,
-      "clash_rules": 197081,
+      "rules": 197273,
+      "clash_rules": 197268,
       "types": {
-        "DOMAIN": 24791,
+        "DOMAIN": 24788,
         "DOMAIN-KEYWORD": 335,
-        "DOMAIN-SUFFIX": 170991,
+        "DOMAIN-SUFFIX": 171181,
         "IP-CIDR": 958,
         "IP-CIDR6": 6,
         "URL-REGEX": 5
       },
-      "sha256": "95164225a7c514ec0b95b423b560409509163fd76b764a30766ea98f1fa9ca66"
+      "sha256": "0f474c30bf7dacaa29011a3ae4ecd2cc7c4b86ba512e522534de68e5d0b2e201"
     },
     "Telegram": {
       "rules": 40,
@@ -213,7 +213,7 @@
       "sha256": "70cef2ac856e8eb547e3b61171f68d3a957f373139b6e42666b8b784a2c63511"
     }
   },
-  "cross_provider_exact_duplicates": 4525,
+  "cross_provider_exact_duplicates": 4524,
   "duplicate_examples": [
     {
       "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
@@ -919,34 +919,319 @@
       ]
     }
   ],
-  "cross_provider_domain_coverages": 3697,
+  "cross_provider_domain_coverages": 3694,
   "domain_coverage_examples": [
     {
-      "domain": "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
-      "suffix": "skk.moe",
+      "domain": "apple.com.akadns.net",
+      "suffix": "akadns.net",
+      "providers": [
+        "Apple",
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "appleworldwidedeveloper.hb-api.omtrdc.net",
+      "suffix": "omtrdc.net",
       "providers": [
         "Reject",
-        "LAN",
-        "Direct",
-        "AI",
+        "Apple",
         "Global"
       ]
     },
     {
-      "domain": "router.asus.com",
-      "suffix": "asus.com",
+      "domain": "appleworldwidedeveloper.sc.omtrdc.net",
+      "suffix": "omtrdc.net",
       "providers": [
-        "LAN",
-        "Direct",
+        "Reject",
+        "Apple",
         "Global"
       ]
     },
     {
-      "domain": "repeater.asus.com",
-      "suffix": "asus.com",
+      "domain": "asahishimbun.sc.omtrdc.net",
+      "suffix": "omtrdc.net",
       "providers": [
-        "LAN",
-        "Direct",
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "assets1.xboxlive.com",
+      "suffix": "xboxlive.com",
+      "providers": [
+        "Microsoft",
+        "Game",
+        "Global"
+      ]
+    },
+    {
+      "domain": "assets2.xboxlive.com",
+      "suffix": "xboxlive.com",
+      "providers": [
+        "Microsoft",
+        "Game",
+        "Global"
+      ]
+    },
+    {
+      "domain": "az416426.vo.msecnd.net",
+      "suffix": "msecnd.net",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "az668014.vo.msecnd.net",
+      "suffix": "msecnd.net",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "az764295.vo.msecnd.net",
+      "suffix": "msecnd.net",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "beatselectronicsllc.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Apple",
+        "Global"
+      ]
+    },
+    {
+      "domain": "cdn.js7k.com",
+      "suffix": "js7k.com",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "community.oneplus.com",
+      "suffix": "oneplus.com",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "configuration-lb.ls-apple.com.akadns.net",
+      "suffix": "akadns.net",
+      "providers": [
+        "Apple",
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "courier-push-apple.com.akadns.net",
+      "suffix": "akadns.net",
+      "providers": [
+        "Apple",
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "databank.worldbank.org",
+      "suffix": "worldbank.org",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "dc.services.visualstudio.com",
+      "suffix": "visualstudio.com",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "ea.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "espn.hb.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "espndotcom.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "gog.qtlglb.com",
+      "suffix": "qtlglb.com",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "lgelectronics.122.2o7.net",
+      "suffix": "2o7.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "linkedin.sc.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "muse.jhu.edu",
+      "suffix": "jhu.edu",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "nationalaustraliaban.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "nvidia.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "push-apple.com.akadns.net",
+      "suffix": "akadns.net",
+      "providers": [
+        "Apple",
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "qualcomm.sc.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "rsshub.henry.wang",
+      "suffix": "wang",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "rt.services.visualstudio.com",
+      "suffix": "visualstudio.com",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "standchartbank.sc.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "standchartbank.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "time.windows.com",
+      "suffix": "windows.com",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "vmware.tt.omtrdc.net",
+      "suffix": "omtrdc.net",
+      "providers": [
+        "Reject",
+        "Global"
+      ]
+    },
+    {
+      "domain": "vscode.search.windows.net",
+      "suffix": "windows.net",
+      "providers": [
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "wetv.qq.com",
+      "suffix": "qq.com",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "www-cdn.icloud.com.akadns.net",
+      "suffix": "akadns.net",
+      "providers": [
+        "Apple",
+        "Microsoft",
+        "Global"
+      ]
+    },
+    {
+      "domain": "cloud.oracle.com",
+      "suffix": "oracle.com",
+      "providers": [
+        "Mainland",
+        "Global"
+      ]
+    },
+    {
+      "domain": "login.microsoftonline.com",
+      "suffix": "microsoftonline.com",
+      "providers": [
+        "Microsoft",
         "Global"
       ]
     },
@@ -1441,286 +1726,6 @@
     {
       "domain": "8315.cn",
       "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "89kvh.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "8bq898.73miqb.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "8c3k.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "8pay.wang",
-      "suffix": "wang",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "8t2.di91ba.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "8y7th.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "8zr4g.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "913h6.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "93ta.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "964ka.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "980he.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "98hx.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "9e7gb.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a-remad.qm989.com",
-      "suffix": "qm989.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.aspnet.tech",
-      "suffix": "aspnet.tech",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.booksir.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.cntv.cn",
-      "suffix": "cntv.cn",
-      "providers": [
-        "Reject",
-        "MainlandMedia"
-      ]
-    },
-    {
-      "domain": "a.diaoyu.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.hsbianma.com",
-      "suffix": "hsbianma.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.psxxw.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.slsbc.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a.xxdy8.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a1.7down.com",
-      "suffix": "7down.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a1.aluntan.com",
-      "suffix": "aluntan.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "a1.mingyihui.net",
-      "suffix": "mingyihui.net",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "aa.sdo.com",
-      "suffix": "sdo.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "aa1.ifeng.com",
-      "suffix": "ifeng.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "aaayc.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "aan.amazon.com",
-      "suffix": "amazon.com",
-      "providers": [
-        "Reject",
-        "Global"
-      ]
-    },
-    {
-      "domain": "aboard.apilocate.amap.com",
-      "suffix": "amap.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "abroad-ad.kingsoft-office-service.com",
-      "suffix": "kingsoft-office-service.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "abtao.wang",
-      "suffix": "wang",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "ac.dun.163yun.com",
-      "suffix": "163yun.com",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "access.open.uc.cn",
-      "suffix": "cn",
-      "providers": [
-        "Reject",
-        "Mainland"
-      ]
-    },
-    {
-      "domain": "achicih.gitee.io",
-      "suffix": "gitee.io",
       "providers": [
         "Reject",
         "Mainland"
