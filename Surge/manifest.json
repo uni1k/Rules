@@ -187,17 +187,17 @@
       "sha256": "a8b516163e1c07149d8bc7162f2edf65596c1a189feea09bed312dc8ad05c56b"
     },
     "Reject": {
-      "rules": 197892,
-      "clash_rules": 197887,
+      "rules": 196667,
+      "clash_rules": 196662,
       "types": {
         "DOMAIN": 24789,
-        "DOMAIN-KEYWORD": 335,
-        "DOMAIN-SUFFIX": 171796,
+        "DOMAIN-KEYWORD": 342,
+        "DOMAIN-SUFFIX": 170564,
         "IP-CIDR": 961,
         "IP-CIDR6": 6,
         "URL-REGEX": 5
       },
-      "sha256": "0580ea1d9f425ab60daa71f60607e3b19f5d68cb29d424ae62f50c352a49adbe"
+      "sha256": "62efd933ce46cf5d372dd9ff393e78634179d9d9a3b97cdd58e388d62f3df180"
     },
     "Telegram": {
       "rules": 40,
@@ -213,7 +213,7 @@
       "sha256": "70cef2ac856e8eb547e3b61171f68d3a957f373139b6e42666b8b784a2c63511"
     }
   },
-  "cross_provider_exact_duplicates": 4524,
+  "cross_provider_exact_duplicates": 4525,
   "duplicate_examples": [
     {
       "rule": "DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
@@ -919,7 +919,7 @@
       ]
     }
   ],
-  "cross_provider_domain_coverages": 3694,
+  "cross_provider_domain_coverages": 3693,
   "domain_coverage_examples": [
     {
       "domain": "7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe",
