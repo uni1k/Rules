@@ -187,17 +187,17 @@
       "sha256": "a8b516163e1c07149d8bc7162f2edf65596c1a189feea09bed312dc8ad05c56b"
     },
     "Reject": {
-      "rules": 196874,
-      "clash_rules": 196869,
+      "rules": 199525,
+      "clash_rules": 199520,
       "types": {
-        "DOMAIN": 24789,
+        "DOMAIN": 24788,
         "DOMAIN-KEYWORD": 342,
-        "DOMAIN-SUFFIX": 170772,
+        "DOMAIN-SUFFIX": 173424,
         "IP-CIDR": 960,
         "IP-CIDR6": 6,
         "URL-REGEX": 5
       },
-      "sha256": "9ef965c099696593ec58764e5afdb6d20f59fd1dad0b4cd7bd4fa8fd4d3af4dc"
+      "sha256": "e587f285ff29c564b26733c622cbec35373509348998fc97d57b8edc400db080"
     },
     "Telegram": {
       "rules": 40,
