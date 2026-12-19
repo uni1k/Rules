@@ -1,6 +1,5 @@
 behavior: domain
 payload:
-  - DOMAIN,7h15.rul353t.1s.m4d3.by.sukk4w.skk.moe
   - DOMAIN-SUFFIX,lan
   - DOMAIN-SUFFIX,m2m
   - DOMAIN-SUFFIX,home
@@ -175,14 +174,14 @@ payload:
   - DOMAIN,instant.arubanetworks.com
   - DOMAIN,setmeup.arubanetworks.com
   - DOMAIN-KEYWORD,cnki.net
-  - DOMAIN-KEYWORD,wanfangdata
-  - DOMAIN-KEYWORD,pkulaw
-  - DOMAIN-KEYWORD,westlawchina
-  - DOMAIN-KEYWORD,readcube
-  - DOMAIN-KEYWORD,sciencedirect
-  - DOMAIN-KEYWORD,elsevier
   - DOMAIN-KEYWORD,deepdyve
   - DOMAIN-KEYWORD,els-cdn
+  - DOMAIN-KEYWORD,elsevier
+  - DOMAIN-KEYWORD,pkulaw
+  - DOMAIN-KEYWORD,readcube
+  - DOMAIN-KEYWORD,sciencedirect
+  - DOMAIN-KEYWORD,wanfangdata
+  - DOMAIN-KEYWORD,westlawchina
   - DOMAIN,ad.10010.com
   - DOMAIN,ad.12306.cn
   - DOMAIN,ain.bgm.tv
