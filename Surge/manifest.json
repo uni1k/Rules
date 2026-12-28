@@ -187,17 +187,17 @@
       "sha256": "a8b516163e1c07149d8bc7162f2edf65596c1a189feea09bed312dc8ad05c56b"
     },
     "Reject": {
-      "rules": 200419,
-      "clash_rules": 200414,
+      "rules": 202241,
+      "clash_rules": 202236,
       "types": {
-        "DOMAIN": 24787,
+        "DOMAIN": 24786,
         "DOMAIN-KEYWORD": 342,
-        "DOMAIN-SUFFIX": 174319,
+        "DOMAIN-SUFFIX": 176142,
         "IP-CIDR": 960,
         "IP-CIDR6": 6,
         "URL-REGEX": 5
       },
-      "sha256": "cacfb47f0258b66bc08401d85dc5891c0449f3693100cd35e2a9779302b2fde3"
+      "sha256": "e4d2911c741718434a756205eeb4e312e9edafa5b290d69ed566c2ee5d71804f"
     },
     "Telegram": {
       "rules": 40,
@@ -917,7 +917,7 @@
       ]
     }
   ],
-  "cross_provider_domain_coverages": 3693,
+  "cross_provider_domain_coverages": 3692,
   "domain_coverage_examples": [
     {
       "domain": "eaasserts-a.akamaihd.net",
